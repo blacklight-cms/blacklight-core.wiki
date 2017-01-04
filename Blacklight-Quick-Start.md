@@ -1,4 +1,4 @@
-## Quick Start Guide
+# Blacklight Quick Start
 ## Required Dependencies
 1. Node.js (https://nodejs.org/en/download/package-manager/)
 2. GIT (https://git-scm.com/downloads)
@@ -6,8 +6,7 @@
 4. Valid credentials and permissions for Gitlab (https://gitlab.entropy.cc/fs-blacklight/fs-blacklight) and FS Stage AEM  instance (https://author13.stage.fourseasons.com)
 5. An SSH key configured in your Gitlab account (https://docs.gitlab.com/ce/ssh/README.html)
 
-
-# Blacklight Quick Start
+## Overview
 Blacklight is a Content Management System (CMS) and web server that runs on the [Node.js](https://nodejs.org) platform and works with [Apache Sling](https://sling.apache.org/)-based content repositories for data storage.
 
 ![img:class=center](http://i.imgur.com/nGfJLv5.jpg)
