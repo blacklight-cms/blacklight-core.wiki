@@ -1,4 +1,3 @@
-# Blacklight Quick Start
 ## Required Dependencies
 1. Node.js (https://nodejs.org/en/download/package-manager/)
 2. GIT (https://git-scm.com/downloads)
