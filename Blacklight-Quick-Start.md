@@ -10,7 +10,8 @@
 # Blacklight Quick Start
 Blacklight is a Content Management System (CMS) and web server that runs on the [Node.js](https://nodejs.org) platform and works with [Apache Sling](https://sling.apache.org/)-based content repositories for data storage.
 
-![img:class=center](/alt/blacklight/docs/images/blacklight-system-diagram-1.svg)
+![img:class=center](http://i.imgur.com/nGfJLv5.jpg)
+
 
 Below are the basic steps to get a new Blacklight instance up and running in your environment.
 
